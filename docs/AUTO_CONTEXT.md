@@ -6,7 +6,7 @@
 |---|---|---|---|---|
 | [riccardopinato/Adaptive-Landscape-Android](https://github.com/riccardopinato/Adaptive-Landscape-Android) | Consumer e sorgente scene contract | `main` | [`3ac3cf5d6f90`](https://github.com/riccardopinato/Adaptive-Landscape-Android/commit/3ac3cf5d6f90e0af37686519c12eb6839b199c40) | 2026-12-10T11:06:37Z |
 | [riccardopinato/App-Factory-Core](https://github.com/riccardopinato/App-Factory-Core) | Policy riuso e Golden | `main` | [`0e05783c15be`](https://github.com/riccardopinato/App-Factory-Core/commit/0e05783c15be1537b01661ffe9474075190777fc) | 2026-12-10T16:24:23Z |
-| [riccardopinato/Idee-app-Archivi-riferimenti](https://github.com/riccardopinato/Idee-app-Archivi-riferimenti) | Catalogo idee/donor | `main` | [`54b0e524c2b7`](https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/commit/54b0e524c2b71e65389cc0f559bd85552ce0259d) | 2026-12-10T16:47:40Z |
+| [riccardopinato/Idee-app-Archivi-riferimenti](https://github.com/riccardopinato/Idee-app-Archivi-riferimenti) | Catalogo idee/donor | `main` | [`d242babfa3fc`](https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/commit/d242babfa3fc3b54162a7b78674c4a8dae8b7a77) | 2026-12-11T14:10:16Z |
 
 I cambiamenti indicano nuovi commit, non modifiche automaticamente approvate o importate nei moduli.
 
